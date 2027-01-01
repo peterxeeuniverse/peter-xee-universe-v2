@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050914">
+
+  <title>PETER XEE UNIVERSE</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    header {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 4%;
+      border-bottom:1px solid var(--border);
+      background:#080f1c;
+      position:sticky;
+      top:0;
+      z-index:10;
+    }
+
+    .logo {
+      font-size:19px;
+      font-weight:900;
+      color:var(--cyan);
+      letter-spacing:2px;
+    }
+
+    nav {
+      display:flex;
+      gap:20px;
+      align-items:center;
+    }
+
+    nav a { color:var(--muted); }
+
+    .hero {
+      text-align:center;
+      padding:100px 15px 75px;
+    }
+
+    .hero p {
+      color:var(--muted);
+      font-size:17px;
+    }
+
+    .section {
+      padding:35px 0;
+    }
+
+    .game-card {
+      min-height:190px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+
+    .game-card h3 {
+      font-size:23px;
+      color:var(--cyan);
+    }
+
+    .game-card p {
+      color:var(--muted);
+      line-height:1.6;
+    }
+
+    .status {
+      color:#00eaff;
+      font-size:12px;
+      letter-spacing:2px;
+    }
+
+    footer {
+      text-align:center;
+      padding:35px 10px;
+      color:var(--muted);
+      border-top:1px solid var(--border);
+      margin-top:50px;
+    }
+
+    #xee-search {
+      width:100%;
+      padding:14px;
+      border-radius:9px;
+      border:1px solid var(--border);
+      background:#0b1425;
+      color:white;
+      margin:20px 0;
+    }
+
+    @media(max-width:600px) {
+      nav { gap:10px; font-size:12px; }
+      .hero { padding:70px 10px; }
+      .logo { font-size:14px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PETER XEE</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#lab">AI Lab</a>
+  </nav>
+</header>
+
+<main class="xee-container">
+
+  <section class="hero" id="home">
+    <div class="status">● SYSTEM ONLINE</div>
+
+    <h1 class="xee-title">
+      PETER XEE<br>
+      <span class="xee-glow">UNIVERSE</span>
+    </h1>
+
+    <p>
+      Impossible Visuals. Infinite Possibilities.
+    </p>
+
+    <a href="#games" class="xee-button">
+      EXPLORE UNIVERSE
+    </a>
+
+    <p>LOCAL TIME: <span id="xee-clock">Loading...</span></p>
+  </section>
+
+  <section class="section" id="games">
+    <h2>GAME UNIVERSE</h2>
+    <p class="xee-muted">Enter another dimension.</p>
+
+    <input
+      id="xee-search"
+      type="search"
+      placeholder="Search games and projects..."
+    >
+
+    <div class="xee-grid">
+
+      <article class="xee-panel game-card"
+        data-xee-search>
+        <div>
+          <div class="status">FEATURED GAME</div>
+          <h3>XEE CITY</h3>
+          <p>
+            Explore a futuristic open world.
+            Drive, discover and experience the city.
+          </p>
+        </div>
+        <a href="#xee-city" class="xee-button">
+          EXPLORE GAME
+        </a>
+      </article>
+
+      <article class="xee-panel game-card"
+        data-xee-search>
+        <div>
+          <div class="status">COMING SOON</div>
+          <h3>XEE RACING</h3>
+          <p>
+            A new racing experience inside
+            the PETER XEE universe.
+          </p>
+        </div>
+        <span class="status">IN DEVELOPMENT</span>
+      </article>
+
+      <article class="xee-panel game-card"
+        data-xee-search>
+        <div>
+          <div class="status">COMING SOON</div>
+          <h3>XEE SPACE</h3>
+          <p>
+            Discover futuristic worlds
+            and new adventures.
+          </p>
+        </div>
+        <span class="status">IN DEVELOPMENT</span>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="lab">
+    <h2>AI LABORATORY</h2>
+
+    <div class="xee-grid">
+      <article class="xee-panel" data-xee-search>
+        <h3 class="xee-glow">XEE AI</h3>
+        <p>Artificial intelligence experiments.</p>
+        <span class="status">DEVELOPMENT ZONE</span>
+      </article>
+
+      <article class="xee-panel" data-xee-search>
+        <h3 class="xee-glow">XEE CREATIVE</h3>
+        <p>Creative tools and visual experiments.</p>
+        <span class="status">DEVELOPMENT ZONE</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>PRO UNIVERSE</h2>
+
+    <div class="xee-panel">
+      <h3 class="xee-glow">XEE PRO PASS</h3>
+      <p>
+        A future premium membership
+        for exclusive universe experiences.
+      </p>
+      <span class="status">COMING SOON</span>
+    </div>
+  </section>
+
+  <section class="section" id="xee-city">
+    <h2>ABOUT XEE CITY</h2>
+    <div class="xee-panel">
+      <h3>THE CITY IS BEING BUILT.</h3>
+      <p>
+        XEE CITY is our open-world car game project.
+        More features and experiences are coming.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <h3 class="xee-glow">PETER XEE UNIVERSE</h3>
+  <p>Created by PETER XEE</p>
+  <p>© 2027 PETER XEE. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
