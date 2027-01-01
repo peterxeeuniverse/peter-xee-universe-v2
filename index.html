@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050914">
+<title>PETER XEE UNIVERSE</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050914;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #12345a;
+  position: sticky;
+  top: 0;
+  background: #050914;
+  z-index: 10;
+}
+
+.logo {
+  color: #00cfff;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 20px;
+  background:
+    radial-gradient(ellipse at center, #07365a 0%, #050914 70%);
+}
+
+.hero h1 {
+  font-size: clamp(38px, 9vw, 70px);
+  color: #00d9ff;
+  text-shadow: 0 0 25px #007bff;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #aabbd0;
+  max-width: 550px;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  background: #00bfff;
+  color: #00111e;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 55px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  color: #00d9ff;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: linear-gradient(145deg, #101e35, #080e1c);
+  border: 1px solid #164b75;
+  border-radius: 14px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00d9ff;
+  box-shadow: 0 0 20px #007bff44;
+}
+
+.card h3 {
+  color: #00d9ff;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #aabbd0;
+  line-height: 1.6;
+}
+
+.game {
+  background: #09172b;
+  border: 1px solid #087cbb;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+}
+
+#gameCanvas {
+  width: 100%;
+  max-width: 500px;
+  background: #101c2d;
+  border: 2px solid #00bfff;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+  touch-action: none;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.controls button {
+  background: #006baf;
+  color: white;
+  border: none;
+  padding: 17px 25px;
+  border-radius: 9px;
+  font-size: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #7189a6;
+  border-top: 1px solid #12345a;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PETER XEE</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+  <h1>PETER XEE UNIVERSE</h1>
+  <p>
+    Welcome to the future. Explore games,
+    artificial intelligence, technology and
+    extraordinary digital experiences.
+  </p>
+  <a href="#games" class="btn">EXPLORE UNIVERSE</a>
+</div>
+
+<section id="games">
+  <h2 class="section-title">GAMING UNIVERSE</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🚗 XEE CITY</h3>
+      <p>
+        Explore the beginning of our open-world
+        driving experience.
+      </p>
+      <a href="#play" class="btn">PLAY NOW</a>
+    </div>
+
+    <div class="card">
+      <h3>🎮 GAMES LAB</h3>
+      <p>
+        Discover experimental games and
+        interactive entertainment.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🌌 FUTURE WORLD</h3>
+      <p>
+        Enter a world of futuristic
+        digital experiences.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="play">
+  <h2 class="section-title">XEE CITY — DEMO</h2>
+
+  <div class="game">
+    <p>Drive your car using the controls below.</p>
+
+    <canvas id="gameCanvas"
+      width="400" height="500"></canvas>
+
+    <div class="controls">
+      <button id="left">◀</button>
+      <button id="right">▶</button>
+    </div>
+
+    <p id="score">Distance: 0</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">OUR PROJECTS</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🤖 PETER XEE JARVIS</h3>
+      <p>
+        A futuristic personal AI assistant project.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🔥 XEE ROAST ENGINE</h3>
+      <p>
+        An experimental AI entertainment platform.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🎬 IMPOSSIBLE VISUALS</h3>
+      <p>
+        Cinematic AI creations by PETER XEE.
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2027 PETER XEE UNIVERSE</p>
+  <p>IMPOSSIBLE VISUALS. UNLIMITED POSSIBILITIES.</p>
+</footer>
+
+<script>
+const canvas = document.getElementById("gameCanvas");
+const ctx = canvas.getContext("2d");
+
+let carX = 180;
+let distance = 0;
+let moving = 0;
+
+function draw() {
+  ctx.clearRect(0, 0, 400, 500);
+
+  ctx.fillStyle = "#14502d";
+  ctx.fillRect(0, 0, 400, 500);
+
+  ctx.fillStyle = "#303b49";
+  ctx.fillRect(65, 0, 270, 500);
+
+  ctx.strokeStyle = "#ffffff";
+  ctx.setLineDash([25, 25]);
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.moveTo(200, 0);
+  ctx.lineTo(200, 500);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  ctx.fillStyle = "#00cfff";
+  ctx.fillRect(carX, 390, 40, 70);
+
+  ctx.fillStyle = "#b5efff";
+  ctx.fillRect(carX + 7, 398, 26, 15);
+
+  ctx.fillStyle = "#050914";
+  ctx.fillRect(carX - 4, 400, 5, 17);
+  ctx.fillRect(carX + 39, 400, 5, 17);
+  ctx.fillRect(carX - 4, 440, 5, 17);
+  ctx.fillRect(carX + 39, 440, 5, 17);
+
+  distance++;
+  document.getElementById("score").textContent =
+    "Distance: " + distance;
+
+  requestAnimationFrame(draw);
+}
+
+function move(direction) {
+  carX += direction * 12;
+  carX = Math.max(75, Math.min(285, carX));
+}
+
+document.getElementById("left").addEventListener(
+  "click", () => move(-1)
+);
+
+document.getElementById("right").addEventListener(
+  "click", () => move(1)
+);
+
+draw();
+</script>
+
+</body>
+</html>
